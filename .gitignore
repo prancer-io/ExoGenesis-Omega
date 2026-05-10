@@ -163,6 +163,10 @@ coordination/orchestration/*
 *.sqlite
 *.sqlite-journal
 *.sqlite-wal
+
+# RuVector runtime artifacts
+*.rvf
+*.rvf.lock
 claude-flow
 # Removed Windows wrapper files per user request
 hive-mind-prompt-*.txt
